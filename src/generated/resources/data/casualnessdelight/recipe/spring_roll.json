@@ -1,0 +1,13 @@
+{
+  "type": "casualnessdelight:deep_frying",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "casualnessdelight:raw_spring_roll"
+  },
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:spring_roll"
+  }
+}

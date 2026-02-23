@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "casualnessdelight:quiche_lorraine"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 4,
+        "id": "casualnessdelight:quiche_lorraine_slice"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

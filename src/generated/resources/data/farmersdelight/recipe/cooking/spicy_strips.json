@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "tag": "c:foods/dough"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "item": "casualnessdelight:capsicum_sauce"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:spicy_strips"
+  }
+}

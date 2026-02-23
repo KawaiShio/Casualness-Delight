@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "farmersdelight:cooked_bacon"
+    },
+    "D": {
+      "item": "farmersdelight:smoked_ham"
+    },
+    "O": {
+      "item": "farmersdelight:pie_crust"
+    },
+    "e": {
+      "tag": "c:eggs"
+    },
+    "m": {
+      "tag": "c:drinks/milk"
+    }
+  },
+  "pattern": [
+    "eee",
+    "BDB",
+    "mOm"
+  ],
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:quiche_lorraine"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "item": "minecraft:salmon"
+        },
+        {
+          "item": "minecraft:cod"
+        }
+      ]
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "item": "casualnessdelight:capsicum"
+    },
+    {
+      "tag": "c:crops/potato"
+    },
+    {
+      "tag": "c:crops/cabbage"
+    },
+    {
+      "tag": "c:crops/potato"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:paper_wrapped_fish"
+  }
+}

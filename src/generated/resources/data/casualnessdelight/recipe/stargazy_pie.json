@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "tag": "c:foods/dough"
+    },
+    "O": {
+      "item": "farmersdelight:pie_crust"
+    },
+    "e": {
+      "tag": "c:foods/cooked_egg"
+    },
+    "m": {
+      "tag": "c:foods/milk"
+    },
+    "s": {
+      "tag": "c:foods/raw_fish"
+    }
+  },
+  "pattern": [
+    "sss",
+    "eDe",
+    "mOm"
+  ],
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:stargazy_pie"
+  }
+}

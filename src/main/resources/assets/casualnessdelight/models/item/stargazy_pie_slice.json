@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "casualnessdelight:item/stargazy_pie_slice"
+  }
+}

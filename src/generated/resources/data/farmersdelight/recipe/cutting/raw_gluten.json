@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "casualnessdelight:raw_gluten"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "casualnessdelight:gluten"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

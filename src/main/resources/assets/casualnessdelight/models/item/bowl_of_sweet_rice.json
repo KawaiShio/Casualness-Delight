@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "casualnessdelight:item/bowl_of_sweet_rice"
+  }
+}

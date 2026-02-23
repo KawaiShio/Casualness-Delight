@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:sugar"
+    },
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "i": {
+      "item": "minecraft:ice"
+    },
+    "l": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " DS",
+    "iSD",
+    "li "
+  ],
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:green_tongue"
+  }
+}

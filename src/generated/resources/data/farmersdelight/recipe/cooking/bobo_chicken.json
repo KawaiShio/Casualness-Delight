@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "casualnessdelight:raw_cabbage_bobo_chicken"
+    },
+    {
+      "item": "casualnessdelight:raw_cabbage_bobo_chicken"
+    },
+    {
+      "item": "casualnessdelight:raw_potato_bobo_chicken"
+    },
+    {
+      "item": "casualnessdelight:raw_potato_bobo_chicken"
+    },
+    {
+      "item": "casualnessdelight:raw_chicken_bobo_chicken"
+    },
+    {
+      "item": "casualnessdelight:raw_chicken_bobo_chicken"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:bobo_chicken"
+  }
+}

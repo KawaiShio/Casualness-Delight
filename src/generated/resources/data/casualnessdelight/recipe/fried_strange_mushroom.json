@@ -1,0 +1,18 @@
+{
+  "type": "casualnessdelight:deep_frying",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": [
+    {
+      "item": "minecraft:warped_fungus"
+    },
+    {
+      "item": "minecraft:crimson_fungus"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:fried_strange_mushroom"
+  }
+}

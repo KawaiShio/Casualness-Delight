@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "casualnessdelight:spring_roll"
+    },
+    "W": {
+      "item": "minecraft:bowl"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SSS",
+    " W "
+  ],
+  "result": {
+    "count": 1,
+    "id": "casualnessdelight:spring_roll_medley"
+  }
+}
